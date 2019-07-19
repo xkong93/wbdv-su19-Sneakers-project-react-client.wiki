@@ -4,8 +4,8 @@
   <p>After search result return, it will display as grid. You can click pictures to get detail information. If there are no further information. It will display no description.</p>
 
 ### Example Query
-[search with word "red"](https://stockx.com/api/browse?_search=red&dataType=product)
-<p>This should return a list of products that contain "red" in its name</p>
+[search with word "air jordan 1"](https://stockx.com/api/browse?_search=airjordan1&dataType=product)
+<p>This should return a list of products that contain "air jordan 1" in its title</p>
 <br>
 
 ## Heroku
