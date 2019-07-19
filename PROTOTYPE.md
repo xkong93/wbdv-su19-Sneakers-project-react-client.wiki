@@ -1,7 +1,7 @@
 ## Api
   Search： [search](https://stockx.com/api/browse?_search=supreme&dataType=product) <br>
   <p>This search function returns a list of result based on search criteria. Search criteria can be one or more words that contains in the name of product brand or series.</p>
-  <p>After search result return, it will display as grid. You can click pictures to get detail information. If there are no further information. It will display no description.</p>
+  <p>After search result return, it will display as grid. You can click pictures to navigate to product detail web page, which contains the product's title, large image and description. If there are no further information. It will display no description.</p>
 
 ### Example Query
 [search with word "air jordan 1"](https://stockx.com/api/browse?_search=airjordan1&dataType=product)
