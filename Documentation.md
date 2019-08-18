@@ -7,7 +7,7 @@
 [search with word "air jordan 1"](https://stockx.com/api/browse?_search=airjordan1&dataType=product)
 <p>This should return a list of products that contain "air jordan 1" in its name</p>
 <br>
-![Jordan](https://raw.githubusercontent.com/bleachalon/Assets/master/2019-08-17%20(1).png)
+![](https://raw.githubusercontent.com/bleachalon/Assets/master/2019-08-17%20(1).png)
 
 ## Heroku
 https://webdev-su19-project-react.herokuapp.com/
